@@ -54,7 +54,17 @@ Two players each pick a class (Warrior or Wizard) and fight through waves of ene
 ---
 
 ## Sample Gameplay
+**Welcome & Stats Reference**
+![Welcome screen](screenshots/01-welcome-screen.png)
 
+**Character & Item Selection**
+![Character setup](screenshots/02-character-setup.png)
+
+**Battle Start**
+![Battle start](screenshots/03-battle-start.png)
+
+**Victory**
+![Victory screen](screenshots/04-victory.png)
 
 ## Design
 
